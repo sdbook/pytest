@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FastAPI Template</title>
+  </head>
+<body>
+	<h1>List Students from table</h1>
+<a href="/www/addForm.html">Add</a>
+<hr>	
+	<table>
+	<tr>
+		<td>activity</td>
+		<td>register name</td>
+		<td>register phone</td>
+		<td></td>
+	</tr>
+	<tr>
+	<form method="post" action="/register">
+		<td>{{ data.title}} <input type="hidden" name="id" value="{{data.id}}"></td>
+		<td><input type="text" name="name"> </td>
+		<td><input type="text" name="phone"> </td>
+		<td><input type="submit"></td>
+	</tr>
+	</table>
+</body>
+</html>
